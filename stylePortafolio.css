@@ -1,0 +1,395 @@
+
+/*Montserrat*/@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Quicksand:wght@500;600;700&display=swap');
+/*Nunito*/@import url('https://fonts.googleapis.com/css2?family=Firjar:wght@100..800&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+/*Quicksand*/@import url('https://fonts.googleapis.com/css2?family=Firjar:wght@100..800&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Quicksand:wght@300..700&display=swap');
+/*Shantell Sans*/@import url('https://fonts.googleapis.com/css2?family=Firjar:wght@100..800&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Quicksand:wght@300..700&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+/*Playwrite FR Moderne*/@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playwrite+FR+Moderne:wght@100..400&family=Quicksand:wght@300..700&display=swap');
+/*Federant*/@import url('https://fonts.googleapis.com/css2?family=Federant&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playwrite+FR+Moderne:wght@148&family=Quicksand:wght@300..700&display=swap');
+
+/* Estilo del contenedor ejemplos de las fuentes */
+.AreaFuentes {
+    display:none;
+    position: absolute;
+    top:0%;
+    left:0%;
+    width: auto;
+    height: auto;
+    border: 2px solid black;
+    background-color: white;
+    margin: 15px;
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    
+}
+
+
+/* ESTILOS Y SELECTORES DEL HEADER */
+
+header {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-image: url(./ImagenesPortafolio/fondoHeader.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 40dvh;                  /* dvh equivale al alto de vista del dispositivo o ventana, es como % pero mas dinamico */
+    min-height: 300px;              /* min-heigth impide que el elemento se haga mas pequeño que lo especificado */
+    border: 5px solid darkblue;
+}
+
+
+header h1 {
+    font-family: 'Montserrat';
+    margin-bottom: 0;
+}
+
+header h2 {
+    font-family: 'Quicksand';
+    font-style: oblique;
+    margin-top: 0;
+}
+
+nav {
+    width: 100%;
+}
+
+header ul {
+    display: flex;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    justify-content: space-evenly;    
+    
+}
+
+header li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: solid 2px black;
+    border-radius: 15px;
+    width: 13dvw;
+    height: 11dvh;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    /* text-shadow permite que un texto tenga un sombreado en una direccion, aplicando 4 sombras distintas en las 4 direcciones se puede simular que las letras tienen un borde sin complicarse demasiado*/
+    text-shadow: 1px 1px black, /* 1º sombra apuntando hacia la esquina inferior derecha */ 
+                -1px 1px black, /* 2º sombra apuntando hacia la esquina inferior izquierda */
+                1px -1px black, /* 3º sombra apuntando hacia la esquina superior derecha */
+                -1px -1px black; /* 4º sombra apuntando hacia la esquina superior izquierda */
+}
+
+
+header a:nth-child(1) li {
+    background-image: url(./ImagenesPortafolio/fondoBotonSobreMi.webp);
+    background-size: cover;
+    
+}
+
+header a:nth-child(2) li {
+    background-image: url(./ImagenesPortafolio/fondoBotonProyectos.webp);
+    background-size: cover;
+}
+
+header a:nth-child(3) li {
+    background-image: url(./ImagenesPortafolio/fondoBotonHabilidades.png);
+    background-size: cover;
+    background-position: 50% 30%;
+}
+
+header a:nth-child(4) li {
+    background-image: url(./ImagenesPortafolio/fondoBotonFormulario.webp);
+    background-size: cover;
+    background-position: 50% 40%;
+}
+
+
+header a:nth-child(1) li:hover {
+    /* Como background-color no admite imagenes y background-image no admite colores pero si funciones, use la funcion linear-gradient pero sin ningun gradiente, simulando asi que el fondo se oscurece encima de la imagen */  
+    background-image: linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.65)), url(./ImagenesPortafolio/fondoBotonSobreMi.webp);
+}
+
+header a:nth-child(2) li:hover {
+    background-image: linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.65)), url(./ImagenesPortafolio/fondoBotonProyectos.webp)
+}
+
+header a:nth-child(3) li:hover {
+    background-image: linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.65)), url(./ImagenesPortafolio/fondoBotonHabilidades.png)
+}
+
+header a:nth-child(4) li:hover {
+    background-image: linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.65)), url(./ImagenesPortafolio/fondoBotonFormulario.webp)
+}
+
+a {
+    text-decoration: none;
+}
+
+
+
+
+
+
+/* ESTILOS Y SELECTORES DEL MAIN */
+
+main {
+    display: flex;
+    flex-direction: column;
+}
+
+p, a, th, td, li {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+section {
+    border-bottom: 3px solid rgb(0, 112, 163);
+}
+
+section h1 {
+    font-family: Shantell Sans;
+}
+
+section h2 {
+    font-family: Playwrite FR Moderne;
+}
+
+section:nth-child(odd) {
+    /* radial gradient es un gradiente en circulo desde el centro */
+        background: radial-gradient(#65D0F4, #337ff8);
+}
+
+section:nth-child(even) {
+    background: radial-gradient(#337ff8, #65D0F4);
+}
+
+/* Seccion 1 */
+section:nth-child(1) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+section:nth-child(1) > div {
+    display: flex;
+    width: 90%;
+    gap: 10px;      /* gap es una propiedad del contenedor flex que indica cuanto espacio hay que dejar entre cada contenedor hijo */ 
+}
+
+section:nth-child(1) img {
+    width: 20dvw;       /* dvw es lo mismo que dvh pero en ancho */
+    height: 20dvw;
+    align-self: center;
+    min-width: none;
+}
+
+
+/* Seccion 2*/
+section:nth-child(2) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+section:nth-child(2) div {
+    display: flex;
+    width: 80%;
+    flex-direction: column;
+    align-items: center;
+    border: solid 2px black;
+    border-radius: 40px;
+    padding: 10px;
+    margin: 20px 0px;
+}
+
+section:nth-child(2) img {
+    width: 70%;
+    border: solid 2px black;
+    border-radius: 10px;
+}
+
+section:nth-child(2) p {
+    padding: 20px;
+}
+
+section:nth-child(2) a {
+    padding: 7px;
+    font-size: 1.2rem;
+}
+
+
+
+
+/* Seccion 3 */
+section:nth-child(3)  {
+    display: flex;
+    flex-direction: column;
+    padding: 2.5%;
+}
+
+section:nth-child(3) h1, #lenguajes {
+    align-self: center;
+}
+
+
+
+section:nth-child(3) h2 {
+    align-self:flex-start;
+    text-decoration: underline 3px;
+
+}
+
+/* Estilos de las tablas de la seccion 3 */
+/* #lenguajes es la tabla principal y #leyenda es la tabla con los colores */
+#lenguajes, #leyenda {
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+#lenguajes {
+    width: 90%;
+    border: solid 4px black;
+}
+
+#lenguajes td:nth-child(1) {
+    font-family:Federant ;
+}
+
+#lenguajes td:nth-child(2) {
+    text-shadow: 1px 1px black,
+                -1px 1px black,
+                1px -1px black,
+                -1px -1px black;
+}
+
+#lenguajes td:nth-child(3) {
+    text-align: left;
+}
+
+#lenguajes th, #lenguajes td {
+    border: solid 2px black;
+    text-align: center;
+    padding: 5px;
+}
+
+#lenguajes th {
+    font-size: large;
+}
+
+#lenguajes th:nth-child(1) {
+    width: 30%;
+}
+
+#lenguajes th:nth-child(2) {
+    width: 20%;
+}
+
+#lenguajes th:nth-child(3) {
+    width: 50%;
+}
+
+#leyenda {
+    align-self: flex-start;
+    margin-left: 5%;
+}
+
+section:nth-child(3) ul {
+    align-self: flex-start;
+    margin: 0px;
+}
+
+section:nth-child(3) li {
+    margin: 2dvh 0;
+}
+
+
+/* ESTILOS Y SELECTORES DEL FOOTER */
+
+footer * {
+    color:rgb(175, 175, 175);
+}
+
+footer {
+    background: linear-gradient(#0044b3, #003488);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer h3, footer h4 {
+    font-family: Montserrat;
+}
+
+footer #redes {
+    display: flex;
+    width: 30%;
+    min-width: 340px;
+    justify-content: space-around;
+
+}
+
+#redes a {
+    text-align: center;
+    width: 4dvw;
+    min-width: 65px;
+}
+
+footer img {
+    width: inherit;     /* El valor 'inherit' significa que heredara el valor del padre */
+    min-width: 65px;
+}
+
+#redes p {
+    color: white;
+    /* Clamp es una funcion que permite elegir el tamaño de fuente de letra dinamicamente
+    El primer valor indica el tamaño minimo
+    El tercer valor indica el tamaño maximo
+    El valor del medio es un tamaño ideal
+    Clamp transforma los 3 valores a px, y el que mas se acerque al tamaño ideal sera el usado */
+    font-size:clamp(0.75rem, 0.8dvw, 1.2rem);       
+    margin: 0;
+}
+
+footer > p {
+    margin: 0 0 20px 0;
+}
+
+footer > p > a {
+    all:revert;        /* Esta propiedad permite limpiar absolutamente todos los estilos de una etiqueta, permitiendo que todos los selectores anteriores no le afecten */
+    font-weight: bold;
+    text-shadow: 1px 1px black,
+                1px -1px black,
+                -1px 1px black,
+                -1px -1px black;
+}
+
+section:nth-child(3) a {
+    align-self: center;
+}
+
+
+/* Estilo de los botones de volver arriba */
+a[href="#navegacion"] {
+    margin:15px;
+}
+
+.volverArriba {
+    width: 3.5dvw;
+    height: 3.5dvw;
+    min-width: 50px;
+    min-height: 50px;
+    border-radius: 100%;
+    background-image: url(./ImagenesPortafolio/botonVolverArriba.png);
+    background-size: cover;
+    /* Transforma el icono del mouse cuando pasa por encima del elemento */
+    cursor: pointer;
+}

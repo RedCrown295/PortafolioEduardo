@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de contacto</title>
+    <link rel="stylesheet" href="styleFormulario.css">
+</head>
+<body>
+    <header>
+        <h1>Formulario de contacto</h1>
+        <a href="index.html" ><button class="volverPortafolio"><img src="./ImagenesFormulario/volverPortafolio.png" alt="iconoVolverPortafolio">Volver al portafolio</button></a>
+    </header>
+    
+    <main>
+        <form action="">
+            <fieldset>
+                <legend>Datos del contactante</legend>
+                <!-- Este div permite que visualmente el borde de lfieldset llegue hasta el borde del contenedor de todo el formulario
+                pero que los elementos del fieldset solo lleguen hasta el 50% del tamaño del fieldset, por eso el fieldset no es el contenedor flex-->
+                <div class="divFieldset">
+                    <label for="clientName">Nombre</label>
+                    <input type="text" id="clientName" name="nombre">
+                    
+                    <label for="clientMail"><strong>*</strong>Correo</label>
+                    <input type="email" id="clientMail" name="correo" required> <!-- 'required' indica que ese campo debe rellenarse si o si-->
+
+                    <label for="entity"><strong>*</strong>Es usted:</label>
+                    <select id="entity" name="entidad" required>
+                        <!-- usando 'selected' que hace que la opcion ya este seleccionada por defecto, 'hidden' para que no aparezca la opcion en la lista y 'value=""' para que la opcion no sea valida se puede simular una especie de placeholder para la lista -->
+                        <option value="" selected hidden>Seleccione una opcion</option>
+                        <option value="empresa">De una empresa</option>
+                        <option value="autonomo">Autonomo</option>
+                        <option value="cliente">Un cliente</option>
+                    </select>
+                    
+                    <label for="jobPlace">Puesto (solo para empresa)</label>
+                    <input type="text" id="jobPlace" name="puesto" >
+                </div>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Datos del proyecto</legend>
+                <div class="divFieldset">
+                    <label for="projectName"><strong>*</strong>Nombre del proyecto</label>
+                    <input type="text" id="projectName" name="nombreProyecto" required>
+                    
+                    <label for="projectCost"><strong>*</strong>Presupuesto del proyecto</label>
+                    <input type="number" id="projectCost" name="costeProyecto"  required>
+
+                    <label for="projectType"><strong>*</strong>Tipo de proyecto:</label>
+                    <select id="projectType" name="tipoProyecto" required>
+                        <option value="" hidden selected>Seleccione una opcion</option>
+                        <option value="pagina">Pagina web</option>
+                        <option value="aplicacion">Aplicacion web</option>
+                        <option value="boceto">Boceto de una web</option>
+                        <option value="otro">Otro</option>
+                    </select>
+
+                    <label for="finalPay">Pago previsto al terminar el proyecto</label>
+                    <input type="number" step="any" id="finalPay" name="pagoFinal">
+                    <!-- 'steps' permite introducir decimales -->
+
+                    <label for="projectDesc">Descripcion del proyecto</label>
+
+                    <!-- Contenedor para aislar el area de texto y que aparezca debajo en vez de al lado -->
+                    <div style="display: flex; justify-content: center; width: 100%;border: none 2px;">
+                        <textarea id="projectDesc" name="descProyecto"></textarea>
+                    </div>
+                </div>
+            </fieldset>
+
+            <div id="botones" >
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Borrar">
+            </div>
+        </form>
+    </main>
+
+</body>
+</html>
